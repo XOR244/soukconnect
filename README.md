@@ -48,3 +48,7 @@ IA.md          journal d'utilisation de l'IA
 - [ ] TP6 · Tests et qualité
 - [ ] TP7 · Travail collaboratif
 - [ ] TP8 · API web et volet IA
+
+## Fonctionnalités
+
+- US-32 · Alerte de stock bas après une commande payée
